@@ -34,6 +34,7 @@
   
   <ItemGroup>
     <PackageReference Include="ClearDomain" Version="0.9.9" />
+    <PackageReference Include="Microsoft.Extensions.Identity.Core" Version="10.0.16" />
     <PackageReference Include="Microsoft.Extensions.Identity.Stores" Version="10.0.10" />
   </ItemGroup>
 
