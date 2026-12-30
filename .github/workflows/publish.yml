@@ -22,25 +22,8 @@ jobs:
             10.0.x
             11.0.x
 
-      - name: Use Node.js
-        uses: actions/setup-node@v7
-        with:
-          node-version: latest
-
-      - name: Start MongoDB
-        uses: supercharge/mongodb-github-action@1.12.1
-        with:
-          mongodb-version: 8.0
-          mongodb-port: 27017
-
-      - name: Restore
-        run: dotnet restore
-
-      - name: Build
-        run: dotnet build --no-restore -c Release
-
       - name: Pack
-        run: dotnet pack --no-build -c Release -o .
+        run: dotnet pack -c Release -o .
 
       - name: NuGet login
         uses: NuGet/login@v1
