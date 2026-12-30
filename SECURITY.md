@@ -2,13 +2,12 @@
 
 ## Supported Versions
 
-The current versions are supported; ClearDomain follows Microsoft's policy.
+The current versions are supported; ClearDomain follows Microsoft's policy for dotnet support.
 
 | Version    | Dotnet | Supported             |
 | ---------- | ------ | --------------------- |
-| >= 0.9.9   | 8/9/10 | :white_check_mark:    |
-| 0.9.6      | 7/8/9  | :x:                   |
-| <= 0.9.5   | < 7    | :x:                   |
+| > 1.x.x    | 10/11  | :white_check_mark:    |
+| <= 0.9.9   | 8/9/10 | :x:                   |
 
 ## Reporting a Vulnerability
 

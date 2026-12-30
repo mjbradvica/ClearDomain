@@ -97,7 +97,7 @@ Equality in dotnet is confusing and difficult to grasp if you are not aware of a
 
 ClearDomain is part of the Simplex Software family, if you enjoy ClearDomain take a look at:
 
-[RapidLaunch uses ClearDomain Aggregate Roots.](https://github.com/mjbradvica/RapidLaunch)
+[RapidLaunch uses Aggregate Roots.](https://github.com/mjbradvica/RapidLaunch)
 [NMedation is the underlying domain event for ClearDomain.](https://github.com/mjbradvica/NMediation)
 [FactoryFoundation for easy, type-safe mapping for entities.](https://github.com/mjbradvica/FactoryFoundation)
 

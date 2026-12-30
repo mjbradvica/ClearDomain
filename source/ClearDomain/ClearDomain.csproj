@@ -1,20 +1,20 @@
 ﻿<Project Sdk="Microsoft.NET.Sdk">
 
   <PropertyGroup>
-    <TargetFrameworks>net8.0;net9.0;net10.0</TargetFrameworks>
+    <TargetFrameworks>net10.0;net11.0</TargetFrameworks>
     <GeneratePackageOnBuild>False</GeneratePackageOnBuild>
 	  <Title>ClearDomain</Title>
 	  <Authors>Michael Bradvica</Authors>
 	  <Company>Simplex Software LLC</Company>
 	  <Description>A set of domain base classes and interfaces for .NET.</Description>
-	  <Copyright>Copyright (c) Simplex Software LLC 2026. All rights reserved.</Copyright>
+	  <Copyright>Copyright (c) Simplex Software LLC 2027. All rights reserved.</Copyright>
 	  <PackageProjectUrl>https://github.com/mjbradvica/ClearDomain</PackageProjectUrl>
 	  <PackageReadmeFile>README.md</PackageReadmeFile>
 	  <RepositoryUrl>https://github.com/mjbradvica/ClearDomain</RepositoryUrl>
 	  <PackageTags>ddd, domain, domain-driven-design</PackageTags>
 	  <PackageLicenseFile>LICENSE</PackageLicenseFile>
     <PackageIcon>logo.png</PackageIcon>
-	  <Version>0.9.9</Version>
+	  <Version>1.11.1</Version>
   </PropertyGroup>
 
   <ItemGroup>
@@ -33,7 +33,7 @@
   </ItemGroup>
 
   <ItemGroup>
-    <PackageReference Include="NMediation.Abstractions" Version="0.9.3" />
+    <PackageReference Include="NMediation.Abstractions" Version="1.11.1" />
   </ItemGroup>
 
 </Project>

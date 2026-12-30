@@ -1,13 +1,13 @@
 ﻿<Project Sdk="Microsoft.NET.Sdk">
 
   <PropertyGroup>
-    <TargetFrameworks>net8.0;net9.0;net10.0</TargetFrameworks>
+    <TargetFrameworks>net10.0;net11.0</TargetFrameworks>
     <GeneratePackageOnBuild>False</GeneratePackageOnBuild>
     <Title>ClearDomain.Identity</Title>
     <Authors>Michael Bradvica</Authors>
     <Company>Simplex Software LLC</Company>
     <Description>A set of domain base classes and interfaces for .NET.</Description>
-    <Copyright>Copyright (c) Simplex Software LLC 2026. All rights reserved.</Copyright>
+    <Copyright>Copyright (c) Simplex Software LLC 2027. All rights reserved.</Copyright>
     <PackageProjectUrl>https://github.com/mjbradvica/ClearDomain</PackageProjectUrl>
     <PackageReadmeFile>README.md</PackageReadmeFile>
     <RepositoryUrl>https://github.com/mjbradvica/ClearDomain</RepositoryUrl>
@@ -34,7 +34,7 @@
   
   <ItemGroup>
     <PackageReference Include="ClearDomain" Version="0.9.9" />
-    <PackageReference Include="Microsoft.Extensions.Identity.Stores" Version="10.0.10" />
+    <PackageReference Include="Microsoft.Extensions.Identity.Stores" Version="11.0.1" />
   </ItemGroup>
 
 </Project>

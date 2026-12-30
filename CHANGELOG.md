@@ -1,5 +1,10 @@
 # Changelog
 
+## 12-30-2026
+
+- dotnet & peer dependency updates
+- small configuration and documentation updates
+
 ## 7-14-2026
 
 - dotnet & peer dependency updates
