@@ -49,4 +49,4 @@ jobs:
           user: ${{ secrets.USERNAME }}
 
       - name: Publish
-        run: dotnet nuget push NMediation.*.*.nupkg --source https://api.nuget.org/v3/index.json --api-key ${{ steps.login.outputs.NUGET_API_KEY }} --skip-duplicate
+        run: dotnet nuget push ClearDomain.*.*.nupkg --source https://api.nuget.org/v3/index.json --api-key ${{ steps.login.outputs.NUGET_API_KEY }} --skip-duplicate
